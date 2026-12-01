@@ -1,5 +1,4 @@
 import { animate, inView, stagger } from "motion";
-import emailjs from '@emailjs/browser';
 import Swal from 'sweetalert2';
 
 // --- NAVBAR SOLID BG ON SCROLL ---
@@ -49,8 +48,6 @@ if (!prefersReducedMotion) {
   });
 }
 
-emailjs.init("B_3lp8WOCcfxWsu0w");
-
 // --- MODAL LOGIC ---
 const modal = document.getElementById('inquiry-modal');
 const modalContent = document.getElementById('modal-content');
@@ -88,9 +85,9 @@ modal.addEventListener('click', (e) => {
   if (e.target === modal) closeModal(); 
 });
 
-// --- GENERIC EMAILJS FORM SENDER ---
-// One reusable sender for every form. Any <form> with named inputs
-// (from_name, reply_to, plan, message, to_email) can be wired up below.
+// --- GENERIC FORM SENDER (posts to public/send-inquiry.php) ---
+// Any <form> with named inputs (from_name, reply_to, plan, message)
+// can be wired up below. Recipients are set server-side.
 function initEmailForm(formId, btnId, { sendingText, successTitle, successText, onSuccess }) {
   const form = document.getElementById(formId);
   const btn = document.getElementById(btnId);
@@ -104,7 +101,10 @@ function initEmailForm(formId, btnId, { sendingText, successTitle, successText, 
     btn.disabled = true;
     btn.classList.add('opacity-75', 'cursor-not-allowed');
 
-    emailjs.sendForm('service_yyrwoin', 'template_av2lpax', form)
+    fetch('send-inquiry.php', { method: 'POST', body: new FormData(form) })
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      })
       .then(() => {
         Swal.fire({
           title: successTitle,
@@ -116,7 +116,7 @@ function initEmailForm(formId, btnId, { sendingText, successTitle, successText, 
         if (onSuccess) onSuccess();
       })
       .catch((error) => {
-        console.error('EmailJS Error:', error);
+        console.error('Inquiry send error:', error);
         Swal.fire({
           title: "Oops!",
           text: "Failed to send inquiry. Please try again later.",

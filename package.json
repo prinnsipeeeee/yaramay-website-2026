@@ -13,7 +13,6 @@
     "vite": "^8.1.1"
   },
   "dependencies": {
-    "@emailjs/browser": "^4.4.1",
     "motion": "^12.42.2",
     "sweetalert2": "^11.26.25"
   }

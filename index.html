@@ -27,6 +27,7 @@
     <meta name="twitter:image" content="https://yaramay.online/og-image.jpg" />
 
     <!-- Favicons & Manifest -->
+    <link rel="preload" as="image" href="/hero-poster.jpg" fetchpriority="high" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -72,6 +73,63 @@
     }
     </script>
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What IT services does Yaramay offer in Cainta, Rizal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yaramay IT Services provides web design, IT support and management, CCTV installation, networking, fiber optics, data security, data center setup and computer maintenance for homes, businesses and subdivisions in Cainta and nearby Rizal areas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you install CCTV cameras in Cainta, Rizal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We survey your property, recommend the right cameras and recorders, install and configure them, and set up remote viewing on your phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which areas do you serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We are based in Cainta, Rizal and serve Rizal, Metro Manila and the rest of the Philippines. We also support clients in the Middle East remotely."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer ongoing IT support or maintenance plans?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We offer monthly support plans covering monitoring, maintenance, backups and priority response. See the Pricing section for current plans."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you build a website for my business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We design and develop fast, mobile-friendly websites, including SEO setup so customers can find your business on Google."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get a free quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send an inquiry using the form on this page, email yaramayservices@gmail.com, or call 0907 525 1376. We usually reply within one business day."
+          }
+        }
+      ]
+    }
+    </script>
+
     <link rel="stylesheet" href="/src/style.css">
   </head>
   <body class="bg-[#0a0f1c] font-sans antialiased text-white m-0">
@@ -84,7 +142,7 @@
         <!-- Logo Section -->
         <div class="flex items-center gap-3 cursor-pointer">
           <div class="w-14 h-14 flex items-center justify-center">
-            <img src="/logo-6.webp" alt="Yaramay Logo" class="w-full h-full object-contain">
+            <img src="/logo-6.webp" alt="Yaramay IT Services logo" class="w-full h-full object-contain">
           </div>
           <span class="text-2xl font-black tracking-wide text-white uppercase mt-1">
             Yaramay
@@ -100,6 +158,7 @@
           <a href="#portfolio" class="hover:text-blue-600 transition-colors">Portfolio</a>
           <a href="#team" class="hover:text-blue-600 transition-colors">Team</a>
           <a href="#pricing" class="hover:text-blue-600 transition-colors">Pricing</a>
+          <a href="#faq" class="hover:text-blue-600 transition-colors">FAQ</a>
         </nav>
 
         <!-- Call to Action Button -->
@@ -209,7 +268,7 @@
             <p class="text-sm text-gray-400 mb-6">Fill out the form and we'll respond within one business day.</p>
 
             <form id="quick-inquiry-form" class="space-y-4">
-              <input type="hidden" name="to_email" value="renier.trenuela@gmail.com, ferdzsabado@gmail.com">
+              <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden">
 
               <div>
                 <label for="quick-name" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Full Name</label>
@@ -355,7 +414,7 @@
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300">
 
               <div class="h-56 w-full relative overflow-hidden">
-                <img loading="lazy" decoding="async" src="/it-design.webp" alt="IT Design" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/it-design.webp" alt="IT design and web development services in Cainta, Rizal" class="w-full h-full object-cover">
               </div>
 
               <div class="p-8">
@@ -373,7 +432,7 @@
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(245,158,11,0.15)] transition-all duration-300">
               <!-- Image Container (TANDAAN: Palitan ang src ng nakahanda mong image) -->
               <div class="h-56 w-full relative overflow-hidden">
-                <img loading="lazy" decoding="async" src="/it-management.webp" alt="IT Management" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/it-management.webp" alt="Managed IT services and support in Rizal, Philippines" class="w-full h-full object-cover">
               </div>
 
               <div class="p-8">
@@ -390,7 +449,7 @@
 
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(239,68,68,0.15)] transition-all duration-300">
               <div class="h-56 w-full relative overflow-hidden">
-                <img loading="lazy" decoding="async" src="/data-security.webp" alt="Data Security" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/data-security.webp" alt="Data security and backup solutions for businesses" class="w-full h-full object-cover">
               </div>
               
               <div class="p-8">
@@ -432,7 +491,7 @@
 
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 relative">
-                <img loading="lazy" decoding="async" src="/feature-1.webp" alt="Technical Support" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/feature-1.webp" alt="Technical support and computer repair" class="w-full h-full object-cover">
               </div>
               <div class="p-6 text-center flex-1 flex flex-col justify-center">
                 <h3 class="text-lg font-bold text-white mb-2">Technical Support</h3>
@@ -445,7 +504,7 @@
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 relative">
                 <!-- Palitan ang src -->
-                <img loading="lazy" decoding="async" src="/feature-1.webp" alt="Web Design" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/feature-1.webp" alt="Website design for Philippine businesses" class="w-full h-full object-cover">
               </div>
               <div class="p-6 text-center flex-1 flex flex-col justify-center">
                 <h3 class="text-lg font-bold text-white mb-2">Web Design</h3>
@@ -458,7 +517,7 @@
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 relative">
                 <!-- Palitan ang src -->
-                <img loading="lazy" decoding="async" src="/feature-3.webp" alt="CCTV Installation" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/feature-3.webp" alt="CCTV camera installation in Cainta, Rizal" class="w-full h-full object-cover">
               </div>
               <div class="p-6 text-center flex-1 flex flex-col justify-center">
                 <h3 class="text-lg font-bold text-white mb-2">CCTV Installation</h3>
@@ -471,7 +530,7 @@
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 relative">
                 <!-- Palitan ang src -->
-                <img loading="lazy" decoding="async" src="/feature-4.webp" alt="Networking" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/feature-4.webp" alt="Network cabling and installation" class="w-full h-full object-cover">
               </div>
               <div class="p-6 text-center flex-1 flex flex-col justify-center">
                 <h3 class="text-lg font-bold text-white mb-2">Networking</h3>
@@ -495,7 +554,7 @@
 
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 relative">
-                <img loading="lazy" decoding="async" src="/feature-6.webp" alt="Fiber Optics" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/feature-6.webp" alt="Fiber optic installation and splicing" class="w-full h-full object-cover">
               </div>
               <div class="p-6 text-center flex-1 flex flex-col justify-center">
                 <h3 class="text-lg font-bold text-white mb-2">Fiber Optics</h3>
@@ -786,7 +845,7 @@
 
           <form id="inquiry-form" class="space-y-4">
             <input type="hidden" name="plan" id="hidden-plan-input">
-            <input type="hidden" name="to_email" value="renier.trenuela@gmail.com, ferdzsabado@gmail.com">
+            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden">
 
             <div>
               <label for="modal-name" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Full Name</label>
@@ -809,6 +868,60 @@
           </form>
         </div>
       </div>
+
+      <!-- FAQ SECTION -->
+      <section id="faq" class="bg-[#0a0f1c] py-24 relative z-20">
+        <div class="max-w-3xl mx-auto px-6">
+          <div class="text-center mb-12">
+            <h2 class="text-4xl md:text-5xl font-black text-white mb-4">Frequently Asked Questions</h2>
+            <p class="text-gray-400">IT services in Cainta, Rizal, answered.</p>
+          </div>
+          <div class="space-y-4">
+          <details class="group bg-[#0f1523] border border-gray-800 rounded-xl p-5">
+            <summary class="flex items-center justify-between cursor-pointer text-white font-semibold list-none">
+              <span>What IT services does Yaramay offer in Cainta, Rizal?</span>
+              <span class="text-blue-500 text-xl ml-4 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-gray-400 text-sm leading-relaxed mt-3">Yaramay IT Services provides web design, IT support and management, CCTV installation, networking, fiber optics, data security, data center setup and computer maintenance for homes, businesses and subdivisions in Cainta and nearby Rizal areas.</p>
+          </details>
+          <details class="group bg-[#0f1523] border border-gray-800 rounded-xl p-5">
+            <summary class="flex items-center justify-between cursor-pointer text-white font-semibold list-none">
+              <span>Do you install CCTV cameras in Cainta, Rizal?</span>
+              <span class="text-blue-500 text-xl ml-4 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-gray-400 text-sm leading-relaxed mt-3">Yes. We survey your property, recommend the right cameras and recorders, install and configure them, and set up remote viewing on your phone.</p>
+          </details>
+          <details class="group bg-[#0f1523] border border-gray-800 rounded-xl p-5">
+            <summary class="flex items-center justify-between cursor-pointer text-white font-semibold list-none">
+              <span>Which areas do you serve?</span>
+              <span class="text-blue-500 text-xl ml-4 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-gray-400 text-sm leading-relaxed mt-3">We are based in Cainta, Rizal and serve Rizal, Metro Manila and the rest of the Philippines. We also support clients in the Middle East remotely.</p>
+          </details>
+          <details class="group bg-[#0f1523] border border-gray-800 rounded-xl p-5">
+            <summary class="flex items-center justify-between cursor-pointer text-white font-semibold list-none">
+              <span>Do you offer ongoing IT support or maintenance plans?</span>
+              <span class="text-blue-500 text-xl ml-4 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-gray-400 text-sm leading-relaxed mt-3">Yes. We offer monthly support plans covering monitoring, maintenance, backups and priority response. See the Pricing section for current plans.</p>
+          </details>
+          <details class="group bg-[#0f1523] border border-gray-800 rounded-xl p-5">
+            <summary class="flex items-center justify-between cursor-pointer text-white font-semibold list-none">
+              <span>Can you build a website for my business?</span>
+              <span class="text-blue-500 text-xl ml-4 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-gray-400 text-sm leading-relaxed mt-3">Yes. We design and develop fast, mobile-friendly websites, including SEO setup so customers can find your business on Google.</p>
+          </details>
+          <details class="group bg-[#0f1523] border border-gray-800 rounded-xl p-5">
+            <summary class="flex items-center justify-between cursor-pointer text-white font-semibold list-none">
+              <span>How do I get a free quote?</span>
+              <span class="text-blue-500 text-xl ml-4 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-gray-400 text-sm leading-relaxed mt-3">Send an inquiry using the form on this page, email yaramayservices@gmail.com, or call 0907 525 1376. We usually reply within one business day.</p>
+          </details>
+          </div>
+        </div>
+      </section>
 
       <!-- 8. CONTACT SECTION -->
       <section id="contact" class="reveal-on-scroll bg-[#0a0f1c] py-24 relative z-20">
@@ -875,7 +988,7 @@
               </p>
 
               <form id="main-contact-form" class="space-y-5">
-                <input type="hidden" name="to_email" value="renier.trenuela@gmail.com, ferdzsabado@gmail.com">
+                <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden">
                 <input type="hidden" name="plan" value="Contact Form Message">
                 <div>
                   <label for="contact-name" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Your Name</label>
@@ -911,7 +1024,7 @@
           <div class="flex flex-col">
             <div class="flex items-center gap-3 mb-6 cursor-pointer">
               <div class="w-10 h-10 flex items-center justify-center">
-                <img loading="lazy" decoding="async" src="/logo5.png" alt="Yaramay Logo" class="w-full h-full object-contain">
+                <img loading="lazy" decoding="async" src="/logo5.png" alt="Yaramay IT Services logo" class="w-full h-full object-contain">
               </div>
               <span class="text-2xl font-black tracking-wide text-white uppercase mt-1">
                 Yaramay
@@ -931,6 +1044,7 @@
               <li><a href="#portfolio" class="text-gray-400 hover:text-blue-500 transition-colors text-sm">Portfolio</a></li>
               <li><a href="#team" class="text-gray-400 hover:text-blue-500 transition-colors text-sm">Team</a></li>
               <li><a href="#pricing" class="text-gray-400 hover:text-blue-500 transition-colors text-sm">Pricing</a></li>
+              <li><a href="#faq" class="text-gray-400 hover:text-blue-500 transition-colors text-sm">FAQ</a></li>
               <li><a href="#contact" class="text-gray-400 hover:text-blue-500 transition-colors text-sm">Contact</a></li>
             </ul>
           </div>

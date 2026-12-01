@@ -29,3 +29,5 @@ invoice-record-system/.env
 *.njsproj
 *.sln
 *.sw?
+
+.env
