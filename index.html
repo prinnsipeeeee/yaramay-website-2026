@@ -3,28 +3,88 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yaramay IT Services</title>
-    <link rel="icon" type="image/svg+xml" href="/logo5.png">
-    <link rel="stylesheet" href="/src/style.css">
-    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
-    <script type="importmap">
+    <title>Yaramay IT Services | Web Design, Networking & IT Support in Cainta, Rizal</title>
+    <meta name="description" content="Yaramay IT Services offers web design, IT support, CCTV installation, networking, fiber optics, and computer maintenance in Cainta, Rizal, Philippines. Free quotes, 24/7 support." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://yaramay.online/" />
+    <meta name="theme-color" content="#0a0f1c" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Yaramay IT Services" />
+    <meta property="og:title" content="Yaramay IT Services | Web Design, Networking & IT Support in Cainta, Rizal" />
+    <meta property="og:description" content="Web design, IT support, CCTV installation, networking, and computer maintenance in Cainta, Rizal, Philippines. Free quotes, 24/7 support." />
+    <meta property="og:url" content="https://yaramay.online/" />
+    <meta property="og:image" content="https://yaramay.online/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_PH" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Yaramay IT Services | Web Design, Networking & IT Support" />
+    <meta name="twitter:description" content="Web design, IT support, CCTV installation, networking, and computer maintenance in Cainta, Rizal, Philippines." />
+    <meta name="twitter:image" content="https://yaramay.online/og-image.jpg" />
+
+    <!-- Favicons & Manifest -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
     {
-      "imports": {
-        "motion": "https://esm.sh/framer-motion"
-      }
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": ["Organization", "LocalBusiness"],
+          "@id": "https://yaramay.online/#org",
+          "name": "Yaramay IT Services",
+          "url": "https://yaramay.online/",
+          "logo": "https://yaramay.online/icon-512.png",
+          "description": "Web design, IT support, CCTV installation, networking, fiber optics, and computer maintenance services based in Cainta, Rizal, Philippines.",
+          "foundingDate": "2018",
+          "telephone": "+63-907-525-1376",
+          "email": "yaramayservices@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Cainta",
+            "addressRegion": "Rizal",
+            "addressCountry": "PH"
+          },
+          "areaServed": ["Cainta", "Rizal", "Philippines", "Middle East"],
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+            "opens": "00:00",
+            "closes": "23:59"
+          },
+          "knowsAbout": ["Web Design", "IT Support", "CCTV Installation", "Networking", "Fiber Optics", "Data Security", "Computer Maintenance", "Data Center"]
+        },
+        {
+          "@type": "WebSite",
+          "url": "https://yaramay.online/",
+          "name": "Yaramay IT Services",
+          "publisher": { "@id": "https://yaramay.online/#org" }
+        }
+      ]
     }
-  </script>
+    </script>
+
+    <link rel="stylesheet" href="/src/style.css">
   </head>
   <body class="bg-[#0a0f1c] font-sans antialiased text-white m-0">
+    <a href="#home" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[200] focus:bg-blue-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to content</a>
     
     <!-- ================= NAVBAR ================= -->
-    <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-md border-b border-gray-800/50">
+    <header id="site-header" class="fixed top-0 left-0 w-full z-50 backdrop-blur-md border-b border-gray-800/50 transition-colors duration-300">
       <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
         
         <!-- Logo Section -->
         <div class="flex items-center gap-3 cursor-pointer">
           <div class="w-14 h-14 flex items-center justify-center">
-            <img src="/logo-6.png" alt="Yaramay Logo" class="w-full h-full object-contain">
+            <img src="/logo-6.webp" alt="Yaramay Logo" class="w-full h-full object-contain">
           </div>
           <span class="text-2xl font-black tracking-wide text-white uppercase mt-1">
             Yaramay
@@ -33,7 +93,7 @@
 
         <!-- Navigation Links -->
         <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-gray-300">
-          <a href="#" class="text-white hover:text-blue-600 transition-colors">Home</a>
+          <a href="#home" class="text-white hover:text-blue-600 transition-colors">Home</a>
           <a href="#about" class="hover:text-blue-600 transition-colors">About</a>
           <a href="#services" class="hover:text-blue-600 transition-colors">Services</a>
           <a href="#features" class="hover:text-blue-600 transition-colors">Features</a>
@@ -49,7 +109,7 @@
           </a>
         </div>
 
-       <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-white focus:outline-none">
+       <button id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-sidebar" class="lg:hidden text-gray-300 hover:text-white focus:outline-none">
         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
         </svg>
@@ -60,13 +120,13 @@
 
       <div id="mobile-sidebar" class="fixed inset-0 bg-black/50 z-100 hidden opacity-0 transition-opacity duration-300">
         <div class="fixed right-0 top-0 h-full w-64 bg-[#0a0f1c] p-6 transform translate-x-full transition-transform duration-300 shadow-2xl" id="sidebar-content">
-          <button id="close-menu-btn" class="text-white mb-8">
+          <button id="close-menu-btn" aria-label="Close menu" class="text-white mb-8">
             <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
           </button>
           <nav class="flex flex-col gap-6 text-white text-lg">
-            <a href="#" class="menu-link">Home</a>
+            <a href="#home" class="menu-link">Home</a>
             <a href="#about" class="menu-link">About</a>
-            <a href="#services" class="manu-link">Services</a>
+            <a href="#services" class="menu-link">Services</a>
             <a href="#features" class="menu-link">Features</a>
             <a href="#portfolio" class="menu-link">Portfolio</a>
             <a href="#team" class="menu-link">Team</a>
@@ -81,11 +141,11 @@
     <main>
       
       <!-- 1. HERO SECTION -->
-      <section id="#" class="relative w-full h-screen flex flex-col items-center justify-center overflow-hidden">
+      <section id="home" class="relative w-full h-screen flex flex-col items-center justify-center overflow-hidden">
         
         <!-- Background Video -->
-        <video autoplay loop muted playsinline class="absolute top-0 left-0 w-full h-full object-cover z-0">
-          <source src="/video5.mp4" type="video/mp4">
+        <video autoplay loop muted playsinline poster="/hero-poster.jpg" class="absolute top-0 left-0 w-full h-full object-cover z-0">
+          <source src="/video5-web.mp4" type="video/mp4">
         </video>
 
         <div class="absolute top-0 left-0 w-full h-full bg-[#0a0f1c]/75 z-10"></div>
@@ -94,26 +154,99 @@
         <div class="relative z-20 text-center px-6 max-w-5xl mx-auto flex flex-col items-center mt-20">
           
           <div class="hero-item opacity-0 border border-gray-400/40 rounded-[30px] px-6 py-2 mb-8 backdrop-blur-sm">
-            <span class="text-xs md:text-sm tracking-[0.25em] text-gray-200 font-bold uppercase font-serif">
+            <span class="text-xs md:text-sm tracking-[0.25em] text-gray-200 font-bold uppercase">
               Innovating the Future
             </span>
           </div>
 
-          <h1 class="hero-item text-6xl md:text-8xl lg:text-[80px] font-black text-white uppercase tracking-tight mb-2 leading-none font-serif">
+          <h1 class="hero-item text-6xl md:text-8xl lg:text-[80px] font-black text-white uppercase tracking-tight mb-2 leading-none">
             Yaramay
           </h1>
 
-          <h2 class="hero-item text-3xl md:text-5xl lg:text-3xl font-bold text-blue-600 mb-6 drop-shadow-md font-serif">
+          <h2 class="hero-item text-3xl md:text-5xl lg:text-3xl font-bold text-blue-600 mb-6 drop-shadow-md">
             Make Your Digital Presence Matter
           </h2>
 
-          <p class="hero-item text-gray-300 text-lg md:text-l max-w-3xl mx-auto mb-10 leading-relaxed font-serif">
+          <p class="hero-item text-gray-300 text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
             We are a passionate team of creative designers and developers, crafting stunning websites and providing comprehensive digital services that help businesses grow.
           </p>
 
-          <a href="#contact" class="hero-item opacity-0 bg-red-900 hover:bg-red-700 text-white font-bold py-4 px-10 rounded-xl text-lg transition-all duration-300 shadow-[0_0_20px_rgba(220,38,38,0.4)] hover:shadow-[0_0_30px_rgba(220,38,38,0.6)] hover:-translate-y-1 font-serif">
+          <a href="#inquiry" class="hero-item opacity-0 bg-red-900 hover:bg-red-700 text-white font-bold py-4 px-10 rounded-xl text-lg transition-all duration-300 shadow-[0_0_20px_rgba(220,38,38,0.4)] hover:shadow-[0_0_30px_rgba(220,38,38,0.6)] hover:-translate-y-1">
             Send Inquiry
           </a>
+
+        </div>
+      </section>
+
+      <!-- 1.5 QUICK INQUIRY SECTION -->
+      <section id="inquiry" class="relative z-20 bg-linear-to-r from-blue-900 via-blue-800 to-blue-900 py-20">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+          <div class="text-center lg:text-left">
+            <div class="inline-block border border-blue-300/40 bg-blue-500/10 rounded-full px-5 py-1.5 mb-6">
+              <span class="text-[11px] font-bold text-blue-200 tracking-widest uppercase">Free Quote · Fast Response</span>
+            </div>
+            <h2 class="text-4xl md:text-5xl font-black text-white mb-4 leading-tight">
+              Have a Project in Mind?
+            </h2>
+            <p class="text-blue-100/90 text-base md:text-lg leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
+              Tell us what you need — web design, networking, CCTV, or IT support — and our team will get back to you within 24 hours.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start text-sm">
+              <a href="tel:+639075251376" class="flex items-center justify-center lg:justify-start gap-2 text-white font-semibold hover:text-blue-200 transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                0907 525 1376
+              </a>
+              <a href="mailto:yaramayservices@gmail.com" class="flex items-center justify-center lg:justify-start gap-2 text-white font-semibold hover:text-blue-200 transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                yaramayservices@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-[#0f1523] rounded-3xl p-8 border border-blue-400/30 shadow-[0_20px_60px_rgba(0,0,0,0.5)]">
+            <h3 class="text-2xl font-bold text-white mb-1">Send an Inquiry</h3>
+            <p class="text-sm text-gray-400 mb-6">Fill out the form and we'll respond within one business day.</p>
+
+            <form id="quick-inquiry-form" class="space-y-4">
+              <input type="hidden" name="to_email" value="renier.trenuela@gmail.com, ferdzsabado@gmail.com">
+
+              <div>
+                <label for="quick-name" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Full Name</label>
+                <input type="text" id="quick-name" name="from_name" class="w-full bg-[#0a0f1c] border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors" placeholder="e.g. John Doe" required>
+              </div>
+
+              <div>
+                <label for="quick-email" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Email Address</label>
+                <input type="email" id="quick-email" name="reply_to" class="w-full bg-[#0a0f1c] border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors" placeholder="e.g. john@company.com" required>
+              </div>
+
+              <div>
+                <label for="quick-plan" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Service Needed</label>
+                <select id="quick-plan" name="plan" class="w-full bg-[#0a0f1c] border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors" required>
+                  <option value="General Inquiry">General Inquiry</option>
+                  <option value="Web Design / Development">Web Design / Development</option>
+                  <option value="IT Design">IT Design</option>
+                  <option value="IT Management">IT Management</option>
+                  <option value="Data Security">Data Security</option>
+                  <option value="CCTV Installation">CCTV Installation</option>
+                  <option value="Networking">Networking</option>
+                  <option value="Data Center">Data Center</option>
+                  <option value="Fiber Optics">Fiber Optics</option>
+                  <option value="Technical Support">Technical Support</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="quick-message" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Message</label>
+                <textarea id="quick-message" name="message" rows="3" class="w-full bg-[#0a0f1c] border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors resize-none" placeholder="Tell us about your project or requirements..." required></textarea>
+              </div>
+
+              <button type="submit" id="quick-submit-btn" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg mt-2">
+                Send Inquiry
+              </button>
+            </form>
+          </div>
 
         </div>
       </section>
@@ -146,19 +279,19 @@
               <div class="grid grid-cols-2 gap-y-8 gap-x-4">
                 <div class="pl-4 border-l-2 border-red-600">
                   <h4 class="text-2xl font-bold text-white mb-1">100%</h4>
-                  <p class="text-xs text-gray-500">Client Satisfaction</p>
+                  <p class="text-sm text-gray-400">Client Satisfaction</p>
                 </div>
                 <div class="pl-4 border-l-2 border-blue-600">
                   <h4 class="text-2xl font-bold text-white mb-1">Modern</h4>
-                  <p class="text-xs text-gray-500">Tech Stack Solutions</p>
+                  <p class="text-sm text-gray-400">Tech Stack Solutions</p>
                 </div>
                 <div class="pl-4 border-l-2 border-blue-400">
                   <h4 class="text-2xl font-bold text-white mb-1">50+</h4>
-                  <p class="text-xs text-gray-500">Global Clients</p>
+                  <p class="text-sm text-gray-400">Global Clients</p>
                 </div>
                 <div class="pl-4 border-l-2 border-emerald-500">
                   <h4 class="text-2xl font-bold text-white mb-1">24/7</h4>
-                  <p class="text-xs text-gray-500">Support</p>
+                  <p class="text-sm text-gray-400">Support</p>
                 </div>
               </div>
             </div>
@@ -168,8 +301,8 @@
               <div class="absolute inset-0 bg-linear-to-r from-red-600 to-blue-600 blur-3xl opacity-20 rounded-3xl w-4/5 mx-auto"></div>
               
               <div class="relative w-4/5 max-w-md aspect-4/3 mx-auto rounded-2xl border border-gray-600/30 shadow-2xl overflow-hidden">
-                <video autoplay loop muted playsinline class="w-full h-full object-cover">
-                  <source src="/Video2.mp4" type="video/mp4">
+                <video autoplay loop muted playsinline preload="metadata" class="w-full h-full object-cover">
+                  <source src="/Video2-web.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
                 <div class="absolute inset-0 bg-linear-to-t from-[#0a0f1c] via-transparent to-transparent opacity-80 pointer-events-none"></div>
@@ -182,19 +315,19 @@
             <div class="bg-[#111624] border border-gray-800/80 rounded-xl p-8 hover:border-gray-600 transition-colors duration-300">
               <svg class="w-8 h-8 text-blue-500 mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
               <h4 class="text-white font-bold text-lg mb-2">Global Reach</h4>
-              <p class="text-xs text-gray-400 leading-relaxed">Providing technical support and solutions to clients worldwide, with a strong focus in the Middle East.</p>
+              <p class="text-sm text-gray-400 leading-relaxed">Providing technical support and solutions to clients worldwide, with a strong focus in the Middle East.</p>
             </div>
 
             <div class="bg-[#111624] border border-gray-800/80 rounded-xl p-8 hover:border-gray-600 transition-colors duration-300">
               <svg class="w-8 h-8 text-blue-500 mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
               <h4 class="text-white font-bold text-lg mb-2">Expert Services</h4>
-              <p class="text-xs text-gray-400 leading-relaxed">Specializing in computer maintenance, web design, and exclusive networking system applications.</p>
+              <p class="text-sm text-gray-400 leading-relaxed">Specializing in computer maintenance, web design, and exclusive networking system applications.</p>
             </div>
 
             <div class="bg-[#111624] border border-gray-800/80 rounded-xl p-8 hover:border-gray-600 transition-colors duration-300">
               <svg class="w-8 h-8 text-blue-500 mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg>
               <h4 class="text-white font-bold text-lg mb-2">Yaramay Brand</h4>
-              <p class="text-xs text-gray-400 leading-relaxed">Dedicated to providing reliable, modern web technology solutions for all your browsing devices.</p>
+              <p class="text-sm text-gray-400 leading-relaxed">Dedicated to providing reliable, modern web technology solutions for all your browsing devices.</p>
             </div>
 
           </div>
@@ -222,7 +355,7 @@
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300">
 
               <div class="h-56 w-full relative overflow-hidden">
-                <img src="/it-design.png" alt="IT Design" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/it-design.webp" alt="IT Design" class="w-full h-full object-cover">
               </div>
 
               <div class="p-8">
@@ -240,7 +373,7 @@
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(245,158,11,0.15)] transition-all duration-300">
               <!-- Image Container (TANDAAN: Palitan ang src ng nakahanda mong image) -->
               <div class="h-56 w-full relative overflow-hidden">
-                <img src="/it-management.png" alt="IT Management" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/it-management.webp" alt="IT Management" class="w-full h-full object-cover">
               </div>
 
               <div class="p-8">
@@ -257,7 +390,7 @@
 
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(239,68,68,0.15)] transition-all duration-300">
               <div class="h-56 w-full relative overflow-hidden">
-                <img src="/data-security.png" alt="Data Security" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/data-security.webp" alt="Data Security" class="w-full h-full object-cover">
               </div>
               
               <div class="p-8">
@@ -299,11 +432,11 @@
 
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 relative">
-                <img src="/feature-1.png" alt="Technical Support" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/feature-1.webp" alt="Technical Support" class="w-full h-full object-cover">
               </div>
               <div class="p-6 text-center flex-1 flex flex-col justify-center">
                 <h3 class="text-lg font-bold text-white mb-2">Technical Support</h3>
-                <p class="text-xs text-gray-400 leading-relaxed">
+                <p class="text-sm text-gray-400 leading-relaxed">
                   24/7 expert assistance to resolve your IT issues anytime.
                 </p>
               </div>
@@ -312,11 +445,11 @@
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 relative">
                 <!-- Palitan ang src -->
-                <img src="/feature-1.png" alt="Web Design" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/feature-1.webp" alt="Web Design" class="w-full h-full object-cover">
               </div>
               <div class="p-6 text-center flex-1 flex flex-col justify-center">
                 <h3 class="text-lg font-bold text-white mb-2">Web Design</h3>
-                <p class="text-xs text-gray-400 leading-relaxed">
+                <p class="text-sm text-gray-400 leading-relaxed">
                   Responsive and functional website that engage users.
                 </p>
               </div>
@@ -325,11 +458,11 @@
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 relative">
                 <!-- Palitan ang src -->
-                <img src="/feature-3.png" alt="CCTV Installation" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/feature-3.webp" alt="CCTV Installation" class="w-full h-full object-cover">
               </div>
               <div class="p-6 text-center flex-1 flex flex-col justify-center">
                 <h3 class="text-lg font-bold text-white mb-2">CCTV Installation</h3>
-                <p class="text-xs text-gray-400 leading-relaxed">
+                <p class="text-sm text-gray-400 leading-relaxed">
                   Secure your space with modern surveillance solutions.
                 </p>
               </div>
@@ -338,11 +471,11 @@
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 relative">
                 <!-- Palitan ang src -->
-                <img src="/feature-4.png" alt="Networking" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/feature-4.webp" alt="Networking" class="w-full h-full object-cover">
               </div>
               <div class="p-6 text-center flex-1 flex flex-col justify-center">
                 <h3 class="text-lg font-bold text-white mb-2">Networking</h3>
-                <p class="text-xs text-gray-400 leading-relaxed">
+                <p class="text-sm text-gray-400 leading-relaxed">
                   Secure and scalable network infrastructure for seamless business connectivity.
                 </p>
               </div>
@@ -350,11 +483,11 @@
 
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 relative">
-                <img src="/feature-5.png" alt="Data Center" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/feature-5.webp" alt="Data Center" class="w-full h-full object-cover">
               </div>
               <div class="p-6 text-center flex-1 flex flex-col justify-center">
                 <h3 class="text-lg font-bold text-white mb-2">Data Center</h3>
-                <p class="text-xs text-gray-400 leading-relaxed">
+                <p class="text-sm text-gray-400 leading-relaxed">
                   Reliable and secure data center setups for optimal server management and storage.
                 </p>
               </div>
@@ -362,11 +495,11 @@
 
             <div class="bg-[#0f1523] rounded-2xl overflow-hidden border border-gray-800/80 hover:-translate-y-1 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 relative">
-                <img src="/feature-6.png" alt="Fiber Optics" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/feature-6.webp" alt="Fiber Optics" class="w-full h-full object-cover">
               </div>
               <div class="p-6 text-center flex-1 flex flex-col justify-center">
                 <h3 class="text-lg font-bold text-white mb-2">Fiber Optics</h3>
-                <p class="text-xs text-gray-400 leading-relaxed">
+                <p class="text-sm text-gray-400 leading-relaxed">
                   High-speed fiber optic cabling solutions for lightning-fast data transmission.
                 </p>
               </div>
@@ -399,7 +532,7 @@
 
             <div class="bg-[#0f1523] rounded-2xl p-6 border border-gray-800/80 hover:-translate-y-2 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 mb-6 rounded-xl overflow-hidden relative">
-                <img src="/HOA.png" alt="Cambridge Village HOA Portal" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/HOA.webp" alt="Cambridge Village HOA Portal" class="w-full h-full object-cover">
               </div>
 
               <div class="flex-1 flex flex-col">
@@ -416,7 +549,7 @@
 
             <div class="bg-[#0f1523] rounded-2xl p-6 border border-gray-800/80 hover:-translate-y-2 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 mb-6 rounded-xl overflow-hidden relative">
-                <img src="/POS.png" alt="Retail POS Network Upgrade" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/POS.webp" alt="Retail POS Network Upgrade" class="w-full h-full object-cover">
               </div>
 
               <div class="flex-1 flex flex-col">
@@ -433,7 +566,7 @@
 
             <div class="bg-[#0f1523] rounded-2xl p-6 border border-gray-800/80 hover:-translate-y-2 hover:border-gray-600 transition-all duration-300 flex flex-col">
               <div class="w-full h-48 mb-6 rounded-xl overflow-hidden relative">
-                <img src="/BACKUP.png" alt="SME Backup & Recovery System" class="w-full h-full object-cover">
+                <img loading="lazy" decoding="async" src="/BACKUP.webp" alt="SME Backup & Recovery System" class="w-full h-full object-cover">
               </div>
 
               <div class="flex-1 flex flex-col">
@@ -474,16 +607,14 @@
                 <span class="self-end border border-gray-700 rounded-full px-3 py-1 text-[9px] font-bold tracking-widest uppercase text-gray-400">Leadership</span>
                 
                 <div class="w-24 h-24 my-5 rounded-full bg-linear-to-tr from-red-600 to-blue-600 p-0.75">
-                  <img src="/team-1.png" alt="Ferdenand Lawag Sabado" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
+                  <img loading="lazy" decoding="async" src="/team-1.png" alt="Ferdenand Lawag Sabado" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
                 </div>
                 
                 <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors mb-1">Ferdenand Lawag Sabado</h3>
-                <p class="text-[10px] text-gray-500 font-bold uppercase tracking-widest mb-6">Chief Executive Officer</p>
+                <p class="text-[11px] text-gray-400 font-bold uppercase tracking-widest mb-6">Chief Executive Officer</p>
                 
                 <div class="flex items-center gap-4 text-[11px] font-bold text-gray-500 uppercase tracking-widest mt-auto">
-                  <a href="#" class="hover:text-white transition-colors">IN</a>
-                  <span class="text-gray-700">|</span>
-                  <a href="mailto:Ferdzsabado@gmail.com" class="hover:text-white transition-colors">EMAIL</a>
+                                    <a href="mailto:Ferdzsabado@gmail.com" class="hover:text-white transition-colors">EMAIL</a>
                 </div>
               </div>
 
@@ -491,136 +622,62 @@
                 <span class="self-end border border-gray-700 rounded-full px-3 py-1 text-[9px] font-bold tracking-widest uppercase text-gray-400">Tech Lead</span>
                 
                 <div class="w-24 h-24 my-5 rounded-full bg-linear-to-tr from-red-600 to-blue-600 p-0.75">
-                  <img src="/team-2.png" alt="Almar Madina" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
+                  <img loading="lazy" decoding="async" src="/team-2.png" alt="Almar Madina" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
                 </div>
                 
                 <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors mb-1">Almar Madina</h3>
-                <p class="text-[10px] text-gray-500 font-bold uppercase tracking-widest mb-6">Head Technical Support in Hardware and Networking</p>
-                
-                <div class="flex items-center gap-4 text-[11px] font-bold text-gray-500 uppercase tracking-widest mt-auto">
-                  <a href="#" class="hover:text-white transition-colors">IN</a>
-                  <span class="text-gray-700">|</span>
-                  <a href="#" class="hover:text-white transition-colors">EMAIL</a>
-                </div>
+                <p class="text-[11px] text-gray-400 font-bold uppercase tracking-widest mb-6">Head Technical Support in Hardware and Networking</p>
               </div>
 
               <div class="group bg-[#0f1523] rounded-2xl p-6 border border-gray-800/80 hover:border-blue-500/50 hover:shadow-[0_0_30px_rgba(37,99,235,0.1)] transition-all duration-300 flex flex-col items-center text-center">
                 <span class="self-end border border-gray-700 rounded-full px-3 py-1 text-[9px] font-bold tracking-widest uppercase text-gray-400">Developer</span>
                 
-                <div class="w-24 h-24 my-5 rounded-full bg-linear-to-tr from-red-600 to-blue-600 p-0.75">
-                  <img src="/team-3.png" alt="Renier Trenuela" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
-                </div>
-                
-                <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors mb-1">Renier Trenuela</h3>
-                <p class="text-[10px] text-gray-500 font-bold uppercase tracking-widest mb-6">Backend / Laravel Specialist</p>
-                
-                <div class="flex items-center gap-4 text-[11px] font-bold text-gray-500 uppercase tracking-widest mt-auto">
-                  <a href="#" class="hover:text-white transition-colors">IN</a>
-                  <span class="text-gray-700">|</span>
-                  <a href="#" class="hover:text-white transition-colors">EMAIL</a>
-                </div>
+                <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors mt-5 mb-1">Renier</h3>
+                <p class="text-[11px] text-gray-400 font-bold uppercase tracking-widest mb-6">Senior Engineer</p>
               </div>
 
               <div class="group bg-[#0f1523] rounded-2xl p-6 border border-gray-800/80 hover:border-blue-500/50 hover:shadow-[0_0_30px_rgba(37,99,235,0.1)] transition-all duration-300 flex flex-col items-center text-center">
                 <span class="self-end border border-gray-700 rounded-full px-3 py-1 text-[9px] font-bold tracking-widest uppercase text-gray-400">Frontend Lead</span>
                 
                 <div class="w-24 h-24 my-5 rounded-full bg-linear-to-tr from-red-600 to-blue-600 p-0.75">
-                  <img src="/team-4.png" alt="Dexter John Chavez" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
+                  <img loading="lazy" decoding="async" src="/team-4.png" alt="Dexter John Chavez" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
                 </div>
                 
                 <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors mb-1">Dexter John Chavez</h3>
-                <p class="text-[10px] text-gray-500 font-bold uppercase tracking-widest mb-6">Frontend / Wordpress Specialist</p>
-                
-                <div class="flex items-center gap-4 text-[11px] font-bold text-gray-500 uppercase tracking-widest mt-auto">
-                  <a href="#" class="hover:text-white transition-colors">IN</a>
-                  <span class="text-gray-700">|</span>
-                  <a href="#" class="hover:text-white transition-colors">EMAIL</a>
-                </div>
+                <p class="text-[11px] text-gray-400 font-bold uppercase tracking-widest mb-6">Frontend / Wordpress Specialist</p>
               </div>
 
               <div class="group bg-[#0f1523] rounded-2xl p-6 border border-gray-800/80 hover:border-blue-500/50 hover:shadow-[0_0_30px_rgba(37,99,235,0.1)] transition-all duration-300 flex flex-col items-center text-center">
                 <span class="self-end border border-gray-700 rounded-full px-3 py-1 text-[9px] font-bold tracking-widest uppercase text-gray-400">Communications</span>
                 
                 <div class="w-24 h-24 my-5 rounded-full bg-linear-to-tr from-red-600 to-blue-600 p-0.75">
-                  <img src="/team-5.png" alt="Hanan A. Naim" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
+                  <img loading="lazy" decoding="async" src="/team-5.png" alt="Hanan A. Naim" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
                 </div>
                 
                 <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors mb-1">Hanan A. Naim</h3>
-                <p class="text-[10px] text-gray-500 font-bold uppercase tracking-widest mb-6">Frontend / Arabic Translator</p>
-                
-                <div class="flex items-center gap-4 text-[11px] font-bold text-gray-500 uppercase tracking-widest mt-auto">
-                  <a href="#" class="hover:text-white transition-colors">IN</a>
-                  <span class="text-gray-700">|</span>
-                  <a href="#" class="hover:text-white transition-colors">EMAIL</a>
-                </div>
-              </div>
-
-              <div class="group bg-[#0f1523] rounded-2xl p-6 border border-gray-800/80 hover:border-blue-500/50 hover:shadow-[0_0_30px_rgba(37,99,235,0.1)] transition-all duration-300 flex flex-col items-center text-center">
-                <span class="self-end border border-gray-700 rounded-full px-3 py-1 text-[9px] font-bold tracking-widest uppercase text-gray-400">Developer</span>
-                
-                <div class="w-24 h-24 my-5 rounded-full bg-linear-to-tr from-red-600 to-blue-600 p-0.75">
-                  <img src="/team-6.png" alt="Rafael Ryan Harnisch" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
-                </div>
-                
-                <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors mb-1">Rafael Ryan Harnisch</h3>
-                <p class="text-[10px] text-gray-500 font-bold uppercase tracking-widest mb-6">Software Engineer</p>
-                
-                <div class="flex items-center gap-4 text-[11px] font-bold text-gray-500 uppercase tracking-widest mt-auto">
-                  <a href="#" class="hover:text-white transition-colors">IN</a>
-                  <span class="text-gray-700">|</span>
-                  <a href="mailto:mailto:rafaelharnischhh@gmail.com" class="hover:text-white transition-colors">EMAIL</a>
-                </div>
-              </div>
-              
-              <div class="group bg-[#0f1523] rounded-2xl p-6 border border-gray-800/80 hover:border-blue-500/50 hover:shadow-[0_0_30px_rgba(37,99,235,0.1)] transition-all duration-300 flex flex-col items-center text-center">
-                <span class="self-end border border-gray-700 rounded-full px-3 py-1 text-[9px] font-bold tracking-widest uppercase text-gray-400">Admin</span>
-                
-                <div class="w-24 h-24 my-5 rounded-full bg-linear-to-tr from-red-600 to-blue-600 p-0.75">
-                  <img src="/team-7.png" alt="Prince Albert Peñaflor" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
-                </div>
-                
-                <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors mb-1">Prince Albert Peñaflor</h3>
-                <p class="text-[10px] text-gray-500 font-bold uppercase tracking-widest mb-6">Overall support</p>
-                
-                <div class="flex items-center gap-4 text-[11px] font-bold text-gray-500 uppercase tracking-widest mt-auto">
-                  <a href="#" class="hover:text-white transition-colors">IN</a>
-                  <span class="text-gray-700">|</span>
-                  <a href="mailto:prynzpenaflor@gmail.com" class="hover:text-white transition-colors">EMAIL</a>
-                </div>
+                <p class="text-[11px] text-gray-400 font-bold uppercase tracking-widest mb-6">Frontend / Arabic Translator</p>
               </div>
 
               <div class="group bg-[#0f1523] rounded-2xl p-6 border border-gray-800/80 hover:border-blue-500/50 hover:shadow-[0_0_30px_rgba(37,99,235,0.1)] transition-all duration-300 flex flex-col items-center text-center">
                 <span class="self-end border border-gray-700 rounded-full px-3 py-1 text-[9px] font-bold tracking-widest uppercase text-gray-400">Operators</span>
                 
                 <div class="w-24 h-24 my-5 rounded-full bg-linear-to-tr from-red-600 to-blue-600 p-0.75">
-                  <img src="/team-8.png" alt="Cecil Habac" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
+                  <img loading="lazy" decoding="async" src="/team-8.png" alt="Cecil Habac" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
                 </div>
                 
                 <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors mb-1">Cecil Habac</h3>
-                <p class="text-[10px] text-gray-500 font-bold uppercase tracking-widest mb-6">Office Administrator</p>
-                
-                <div class="flex items-center gap-4 text-[11px] font-bold text-gray-500 uppercase tracking-widest mt-auto">
-                  <a href="#" class="hover:text-white transition-colors">IN</a>
-                  <span class="text-gray-700">|</span>
-                  <a href="mailto:" class="hover:text-white transition-colors">EMAIL</a>
-                </div>
+                <p class="text-[11px] text-gray-400 font-bold uppercase tracking-widest mb-6">Office Administrator</p>
               </div>
 
               <div class="group bg-[#0f1523] rounded-2xl p-6 border border-gray-800/80 hover:border-blue-500/50 hover:shadow-[0_0_30px_rgba(37,99,235,0.1)] transition-all duration-300 flex flex-col items-center text-center">
                 <span class="self-end border border-gray-700 rounded-full px-3 py-1 text-[9px] font-bold tracking-widest uppercase text-gray-400">Technical Support</span>
                 
                 <div class="w-24 h-24 my-5 rounded-full bg-linear-to-tr from-red-600 to-blue-600 p-0.75">
-                  <img src="worker.png" alt="Bong Rodilas" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
+                  <img loading="lazy" decoding="async" src="/worker.png" alt="Bong Rodilas" class="w-full h-full rounded-full border-4 border-[#0f1523] object-cover bg-white">
                 </div>
                 
                 <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors mb-1">Bong Rodilas</h3>
-                <p class="text-[10px] text-gray-500 font-bold uppercase tracking-widest mb-6">Technical Support in CCTV and Networking</p>
-                
-                <div class="flex items-center gap-4 text-[11px] font-bold text-gray-500 uppercase tracking-widest mt-auto">
-                  <a href="#" class="hover:text-white transition-colors">IN</a>
-                  <span class="text-gray-700">|</span>
-                  <a href="#" class="hover:text-white transition-colors">EMAIL</a>
-                </div>
+                <p class="text-[11px] text-gray-400 font-bold uppercase tracking-widest mb-6">Technical Support in CCTV and Networking</p>
               </div>
 
             </div>
@@ -716,7 +773,7 @@
       <div id="inquiry-modal" class="fixed inset-0 z-100 hidden items-center justify-center bg-[#0a0f1c]/80 backdrop-blur-sm p-4 opacity-0 transition-opacity duration-300">
         <div class="bg-[#0f1523] border border-gray-700 rounded-3xl p-8 w-full max-w-md relative shadow-2xl transform scale-95 transition-transform duration-300" id="modal-content">
           
-          <button id="close-modal" class="absolute top-4 right-4 text-gray-500 hover:text-white bg-gray-800 hover:bg-gray-700 rounded-full p-1.5 transition-colors">
+          <button id="close-modal" aria-label="Close inquiry form" class="absolute top-4 right-4 text-gray-500 hover:text-white bg-gray-800 hover:bg-gray-700 rounded-full p-1.5 transition-colors">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
           </button>
 
@@ -725,20 +782,21 @@
 
           <form id="inquiry-form" class="space-y-4">
             <input type="hidden" name="plan" id="hidden-plan-input">
+            <input type="hidden" name="to_email" value="renier.trenuela@gmail.com, ferdzsabado@gmail.com">
 
             <div>
-              <label class="block text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-2">Full Name</label>
-              <input type="text" name="from_name" class="w-full bg-[#0a0f1c] border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors" placeholder="e.g. John Doe" required>
+              <label for="modal-name" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Full Name</label>
+              <input type="text" id="modal-name" name="from_name" class="w-full bg-[#0a0f1c] border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors" placeholder="e.g. John Doe" required>
             </div>
             
             <div>
-              <label class="block text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-2">Email Address</label>
-              <input type="email" name="reply_to" class="w-full bg-[#0a0f1c] border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors" placeholder="e.g. john@company.com" required>
+              <label for="modal-email" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Email Address</label>
+              <input type="email" id="modal-email" name="reply_to" class="w-full bg-[#0a0f1c] border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors" placeholder="e.g. john@company.com" required>
             </div>
 
             <div>
-              <label class="block text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-2">Additional Notes</label>
-              <textarea name="message" rows="3" class="w-full bg-[#0a0f1c] border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors resize-none" placeholder="Any specific requirements or questions?"></textarea>
+              <label for="modal-notes" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Additional Notes</label>
+              <textarea id="modal-notes" name="message" rows="3" class="w-full bg-[#0a0f1c] border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors resize-none" placeholder="Any specific requirements or questions?"></textarea>
             </div>
 
             <button type="submit" id="submit-btn" class="w-full bg-linear-to-r from-blue-500 to-red-500 hover:from-blue-600 hover:to-red-600 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg mt-2">
@@ -753,12 +811,12 @@
         <div class="max-w-6xl mx-auto px-6">
           
           <div class="text-center mb-16">
-            <h2 class="text-sm font-bold text-blue-500 tracking-widest uppercase mb-4">
+            <p class="text-sm font-bold text-blue-500 tracking-widest uppercase mb-4">
               Get in touch
-            </h2>
-            <h3 class="text-4xl md:text-5xl font-black mb-4">
+            </p>
+            <h2 class="text-4xl md:text-5xl font-black mb-4">
               <span class="text-transparent bg-clip-text bg-linear-to-r from-purple-400 to-pink-300">Contact Us</span>
-            </h3>
+            </h2>
             <p class="text-gray-400 text-sm md:text-base max-w-2xl mx-auto">
               We'd love to hear from you. Send us a message or reach out through the details below.
             </p>
@@ -788,7 +846,7 @@
                     </div>
                     <div>
                       <p class="text-[10px] font-bold tracking-widest text-gray-500 uppercase mb-1">Phone</p>
-                      <p class="text-sm text-gray-300 font-medium">+966 508 624 264</p>
+                      <p class="text-sm text-gray-300 font-medium">0907 525 1376</p>
                     </div>
                   </div>
 
@@ -798,19 +856,9 @@
                     </div>
                     <div>
                       <p class="text-[10px] font-bold tracking-widest text-gray-500 uppercase mb-1">Email</p>
-                      <p class="text-sm text-gray-300 font-medium">sab_princes@yahoo.com</p>
+                      <p class="text-sm text-gray-300 font-medium">yaramayservices@gmail.com</p>
                     </div>
                   </div>
-                </div>
-              </div>
-
-              <div class="bg-[#0f1523] rounded-3xl p-8 border border-gray-800/80">
-                <h4 class="text-sm font-bold text-white mb-6">Visit our social channels</h4>
-                <div class="flex gap-4">
-                  <a href="#" class="w-10 h-10 rounded-full bg-gray-800/80 flex items-center justify-center text-xs font-bold text-gray-400 hover:bg-blue-600 hover:text-white transition-colors">FB</a>
-                  <a href="#" class="w-10 h-10 rounded-full bg-gray-800/80 flex items-center justify-center text-xs font-bold text-gray-400 hover:bg-blue-400 hover:text-white transition-colors">TW</a>
-                  <a href="#" class="w-10 h-10 rounded-full bg-gray-800/80 flex items-center justify-center text-xs font-bold text-gray-400 hover:bg-pink-600 hover:text-white transition-colors">IG</a>
-                  <a href="#" class="w-10 h-10 rounded-full bg-gray-800/80 flex items-center justify-center text-xs font-bold text-gray-400 hover:bg-blue-700 hover:text-white transition-colors">IN</a>
                 </div>
               </div>
 
@@ -823,19 +871,21 @@
               </p>
 
               <form id="main-contact-form" class="space-y-5">
+                <input type="hidden" name="to_email" value="renier.trenuela@gmail.com, ferdzsabado@gmail.com">
+                <input type="hidden" name="plan" value="Contact Form Message">
                 <div>
-                  <label class="block text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-2">Your Name</label>
-                  <input type="text" name="from_name" class="w-full bg-[#0a0f1c] border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition-colors" placeholder="Enter your name" required>
+                  <label for="contact-name" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Your Name</label>
+                  <input type="text" id="contact-name" name="from_name" class="w-full bg-[#0a0f1c] border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition-colors" placeholder="Enter your name" required>
                 </div>
                 
                 <div>
-                  <label class="block text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-2">Your Email</label>
-                  <input type="email" name="reply_to" class="w-full bg-[#0a0f1c] border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition-colors" placeholder="Enter your email" required>
+                  <label for="contact-email" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Your Email</label>
+                  <input type="email" id="contact-email" name="reply_to" class="w-full bg-[#0a0f1c] border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition-colors" placeholder="Enter your email" required>
                 </div>
 
                 <div>
-                  <label class="block text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-2">Your Message</label>
-                  <textarea name="message" rows="5" class="w-full bg-[#0a0f1c] border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition-colors resize-none" placeholder="Write your message here..." required></textarea>
+                  <label for="contact-message" class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Your Message</label>
+                  <textarea id="contact-message" name="message" rows="5" class="w-full bg-[#0a0f1c] border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition-colors resize-none" placeholder="Write your message here..." required></textarea>
                 </div>
 
                 <button type="submit" id="main-submit-btn" class="w-full bg-linear-to-r from-blue-500 to-red-600 hover:from-blue-600 hover:to-red-700 text-white font-bold py-4 rounded-xl transition-all shadow-lg mt-4">
@@ -857,7 +907,7 @@
           <div class="flex flex-col">
             <div class="flex items-center gap-3 mb-6 cursor-pointer">
               <div class="w-10 h-10 flex items-center justify-center">
-                <img src="/logo5.png" alt="Yaramay Logo" class="w-full h-full object-contain">
+                <img loading="lazy" decoding="async" src="/logo5.png" alt="Yaramay Logo" class="w-full h-full object-contain">
               </div>
               <span class="text-2xl font-black tracking-wide text-white uppercase mt-1">
                 Yaramay

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /invoice-record-system/
+
+Sitemap: https://yaramay.online/sitemap.xml
